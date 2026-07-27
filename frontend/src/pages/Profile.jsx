@@ -5,7 +5,7 @@ import { setActiveChatPartner } from '../redux/slices/chatSlice';
 import api from '../services/api';
 import LoadingSpinner from '../components/common/LoadingSpinner';
 import { 
-  FiMapPin, FiGlobal, FiLinkedin, FiGithub, FiTwitter, 
+  FiMapPin, FiGlobe, FiLinkedin, FiGithub, FiTwitter, 
   FiStar, FiMessageSquare, FiCalendar, FiShare2, FiBookmark 
 } from 'react-icons/fi';
 import toast from 'react-hot-toast';
@@ -141,7 +141,7 @@ const Profile = () => {
             <div className="space-y-3">
               {profileUser?.socialLinks?.website && (
                 <a href={profileUser.socialLinks.website} target="_blank" rel="noreferrer" className="flex items-center gap-3 text-slate-500 hover:text-brand-600 text-sm">
-                  <FiGlobal /> <span className="truncate">{profileUser.socialLinks.website}</span>
+                  <FiGlobe /> <span className="truncate">{profileUser.socialLinks.website}</span>
                 </a>
               )}
               {profileUser?.socialLinks?.linkedin && (

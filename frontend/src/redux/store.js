@@ -1,5 +1,3 @@
-const { configureStore } = require('@reduxjs/toolkit');
-// Note: We use ES module import in Vite frontend, but require isn't valid for ESM. Let's write ES module imports.
 import { configureStore } from '@reduxjs/toolkit';
 import authReducer from './slices/authSlice';
 import skillReducer from './slices/skillSlice';
